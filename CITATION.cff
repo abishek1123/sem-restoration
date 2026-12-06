@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "SEM Image Restoration with Measured-Degradation Awareness and Operator-Selected Multi-Exit Inference"
+authors:
+  - family-names: Sundararaman
+    given-names: Abishek
+    orcid: "https://orcid.org/0009-0005-0926-420X"
+  - family-names: J
+    given-names: Deepika
+    orcid: "https://orcid.org/0000-0002-1246-4609"
+  - family-names: "B A"
+    given-names: Anmol
+    orcid: "https://orcid.org/0009-0006-6869-2981"
+  - family-names: Annapareddy
+    given-names: "Hardhik Sai Ram Reddy"
+    orcid: "https://orcid.org/0009-0005-9600-4552"
+license: MIT
+preferred-citation:
+  type: article
+  title: "SEM Image Restoration with Measured-Degradation Awareness, Operator-Selected Multi-Exit Inference, and Defect-Preservation Analysis"
+  authors:
+    - family-names: Sundararaman
+      given-names: Abishek
+    - family-names: J
+      given-names: Deepika
+    - family-names: "B A"
+      given-names: Anmol
+    - family-names: Annapareddy
+      given-names: "Hardhik Sai Ram Reddy"
+  year: 2026

@@ -1,0 +1,3 @@
+method,n,psnr,ssim,lpips,gain_vs_bicubic_db,note
+bicubic,297,20.45547,0.509890,,0.0,reference
+bm3d+bicubic,297,23.21219,0.558875,0.499921,2.75673,oracle-tuned logvst sigma=0.06
